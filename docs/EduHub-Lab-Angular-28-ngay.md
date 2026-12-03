@@ -41,6 +41,10 @@ Phần tổng quan có 2 hình, mỗi hình trả lời một câu hỏi. Hình 
 
 [![Kiến trúc runtime EduHub](images/eduhub-00-overall.svg)](images/eduhub-00-overall.svg)
 
+Cùng kiến trúc runtime, bản vẽ bằng draw.io (mở file `.drawio.svg` trong draw.io để chỉnh sửa):
+
+[![Kiến trúc tổng EduHub (draw.io)](images/eduhub-00-overall.drawio.svg)](images/eduhub-00-overall.drawio.svg)
+
 ### Test & CI
 
 Hình thứ hai nối mỗi công cụ test với phần nó kiểm tra. Đây là kim tự tháp test của dự án dưới dạng sơ đồ, dùng để ôn trước phỏng vấn.
